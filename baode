@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>材料质量信息查询</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 14px;
+      font-family: Arial, "Microsoft YaHei", "PingFang SC", sans-serif;
+      font-size: 13px;
+      color: #222;
+      background: #f7f7f7;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 2px;
+      margin-bottom: 10px;
+      padding: 14px 16px 16px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 500;
+      color: #555;
+    }
+
+    .section-title .icon {
+      color: #e60012;
+      font-size: 17px;
+      line-height: 1;
+    }
+
+    .info-table,
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .info-table td,
+    .data-table th,
+    .data-table td {
+      height: 34px;
+      padding: 8px 4px;
+      border-bottom: 1px solid #d9d9d9;
+      vertical-align: middle;
+      word-break: break-word;
+    }
+
+    .info-table td {
+      font-weight: 600;
+    }
+
+    .info-table .label {
+      color: #222;
+    }
+
+    .info-table .value {
+      color: #222;
+      font-weight: 600;
+    }
+
+    .data-table th {
+      text-align: left;
+      font-weight: 700;
+      color: #111;
+      background: #fff;
+    }
+
+    .data-table td {
+      color: #222;
+    }
+
+    .data-table .center,
+    .data-table th.center {
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 8px;
+        font-size: 12px;
+      }
+
+      .card {
+        padding: 12px;
+      }
+
+      .section-title {
+        font-size: 16px;
+      }
+
+      .info-table,
+      .data-table {
+        table-layout: auto;
+      }
+
+      .info-table td,
+      .data-table th,
+      .data-table td {
+        padding: 8px 2px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h2 class="section-title"><span class="icon">◆</span>客户信息</h2>
+      <table class="info-table">
+        <tr>
+          <td colspan="2"><span class="label">购买单位：</span><span class="value">上海施璐德国际贸易有限公司</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">出库日期：</span><span class="value">2026-04-08 09:43:41</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">提货单号：</span><span class="value">202604070013</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">材质单查询码：</span><span class="value">002435</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">车号：</span><span class="value">辽CK7212</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">运输公司：</span><span class="value">鞍山市金亿达运输有限公司</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">到达地：</span><span class="value">鞍山——山东省 泰安市 润庄市场</span></td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title"><span class="icon">▦</span>件次信息</h2>
+      <table class="info-table">
+        <tr>
+          <td colspan="2"><span class="label">产品名称：</span><span class="value">槽钢</span></td>
+        </tr>
+        <tr>
+          <td><span class="label">规格：</span><span class="value">40c</span></td>
+          <td><span class="label">钢号：</span><span class="value">S355JR</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">炉批号：</span><span class="value">P640644</span></td>
+        </tr>
+        <tr>
+          <td colspan="2"><span class="label">执行标准：</span><span class="value">EN 10025-2: 2004</span></td>
+        </tr>
+        <tr>
+          <td><span class="label">捆号：</span><span class="value">ASBD0000517154</span></td>
+          <td><span class="label">支数：</span><span class="value">14 支(整件)</span></td>
+        </tr>
+        <tr>
+          <td><span class="label">长度：</span><span class="value">12 米</span></td>
+          <td><span class="label">重量：</span><span class="value">12.012 吨</span></td>
+        </tr>
+        <tr>
+          <td><span class="label">轧钢车间：</span><span class="value">丁班</span></td>
+          <td><span class="label">成品车间：</span><span class="value">丁班</span></td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title"><span class="icon">▲</span>成分信息</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>成分</th>
+            <th>结果</th>
+            <th class="center">单位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>C</td><td>0.17</td><td class="center">%</td></tr>
+          <tr><td>Mn</td><td>1.38</td><td class="center">%</td></tr>
+          <tr><td>Si</td><td>0.36</td><td class="center">%</td></tr>
+          <tr><td>P</td><td>0.025</td><td class="center">%</td></tr>
+          <tr><td>S</td><td>0.020</td><td class="center">%</td></tr>
+          <tr><td>N</td><td>0.002</td><td class="center">%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title"><span class="icon">▲</span>物理特性</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>项目</th>
+            <th>结果</th>
+            <th class="center">单位</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>抗拉强度</td><td>536</td><td class="center">MPa</td></tr>
+          <tr><td>屈服强度</td><td>373</td><td class="center">MPa</td></tr>
+          <tr><td>断后伸长率</td><td>29</td><td class="center">%</td></tr>
+          <tr><td>冷弯试验结果</td><td>合格</td><td class="center"></td></tr>
+          <tr><td>冲击吸收功A</td><td>52</td><td class="center">J</td></tr>
+          <tr><td>冲击吸收功B</td><td>60</td><td class="center">J</td></tr>
+          <tr><td>冲击吸收功C</td><td>61</td><td class="center">J</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
